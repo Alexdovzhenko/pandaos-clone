@@ -1,0 +1,1409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-WZB4SZ6P');</script>
+  <!-- End Google Tag Manager -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>PandaOS — The secure AI workspace for high-output teams</title>
+  <meta name="description" content="PandaOS unifies your AI tools, workflows, and team context in one secure workspace — reduce fragmentation and keep humans in control." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="PandaOS — The secure AI workspace for high-output teams" />
+  <meta property="og:description" content="PandaOS unifies your AI tools, workflows, and team context in one secure workspace — reduce fragmentation and keep humans in control." />
+  <meta property="og:image" content="https://pandaos.vercel.app/og-image.png" />
+  <meta property="og:url" content="https://pandaos.vercel.app" />
+  <meta property="og:type" content="website" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PandaOS — The secure AI workspace for high-output teams" />
+  <meta name="twitter:description" content="PandaOS unifies your AI tools, workflows, and team context in one secure workspace — reduce fragmentation and keep humans in control." />
+  <meta name="twitter:image" content="https://pandaos.vercel.app/og-image.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- FAQ Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How is PandaOS different from AI chat tools like ChatGPT or Claude?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "AI chat tools are single-session, single-purpose interfaces. PandaOS is a persistent workspace that connects your AI tools, preserves context across sessions, and coordinates work across your entire stack. You don't start from zero every time. Your context, decisions, and project history carry forward."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How is PandaOS different from coding copilots like Cursor or GitHub Copilot?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Copilots work inside a single editor on a single task. PandaOS operates across your entire AI stack — engineering, marketing, ops, finance — in one unified workspace. It also preserves context across sessions and coordinates work across tools, something single-purpose copilots can't do."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How does PandaOS handle privacy and security?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "All AI workflows run inside an isolated sandbox — actions are scoped and cannot reach systems outside the defined boundary. Your data is never used to train AI models. Integrations are permissioned — you control exactly what PandaOS can access. Every significant action requires human review before it executes. SOC 2 compliance is in progress. Security documentation is available on request."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does PandaOS store context across sessions?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Persistent context is one of PandaOS's core capabilities. Your workflows, project history, decisions, and team context are preserved across sessions, tools, and team members. This is operational continuity — not just chat memory. You pick up where you left off, every time."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does PandaOS replace team members?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. PandaOS is built around orchestration, not replacement. Humans remain the decision-makers. PandaOS coordinates your AI tools and workflows so your team can work more effectively — but every key action requires human review and approval. The goal is better collaboration between people and AI, not removing people from the loop."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How does human review and approval work?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "You define which actions require approval. PandaOS surfaces the output for your review before anything executes. You can approve, modify, or reject at any point. This applies to everything from drafts and reports to deployments and integrations. Oversight is built into the system — not bolted on."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which tools does PandaOS connect to?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Currently: Gmail, Outlook, GitHub, Vercel, Supabase, Notion, Linear, Jira, Slack, Stripe, Figma, HubSpot, Twitter/X, and 20 more. All integrations are permissioned — you connect only the tools you choose. We're adding integrations continuously based on what teams actually need."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WZB4SZ6P"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+  <!-- ═══════════════════════════════════════════
+       ANNOUNCEMENT BAR
+  ═══════════════════════════════════════════ -->
+  <div class="announcement-bar">
+    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+    Your AI stack, unified in one secure workspace &nbsp;·&nbsp; Privacy-first by design
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       HEADER
+  ═══════════════════════════════════════════ -->
+  <header class="header">
+    <div class="container header-inner">
+      <div class="logo">
+        <div class="logo-icon">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+            <rect width="28" height="28" rx="8" fill="#0a0a0a"/>
+            <circle cx="14" cy="14" r="6" fill="white"/>
+            <circle cx="10" cy="10" r="2" fill="#0a0a0a"/>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-name">PandaOS</span>
+          <span class="logo-sub">by Pandata</span>
+        </div>
+      </div>
+      <nav class="header-nav">
+        <a href="#security" class="nav-link">Security</a>
+        <a href="#how-it-works" class="nav-link">How it works</a>
+        <a href="#compare" class="nav-link">Compare</a>
+        <a href="#use-cases" class="nav-link">Use cases</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+      </nav>
+      <a href="#waitlist" class="btn btn-dark">Get Early Access</a>
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════════ -->
+  <section class="hero">
+    <div class="container hero-inner">
+
+      <div class="hero-badge">
+        <span class="hero-badge-dot"></span>
+        Privacy-first &nbsp;·&nbsp; Enterprise-ready &nbsp;·&nbsp; Now in early access
+      </div>
+
+      <h1 class="hero-title">
+        <span class="hero-title-line">The secure AI workspace</span>
+        <span class="hero-title-accent">for high-output teams.</span>
+      </h1>
+
+      <p class="hero-sub">
+        PandaOS brings your AI tools, workflows, and team context into one secure workspace —
+        so you can reduce fragmentation, continue work across sessions, and keep humans in control.
+      </p>
+
+      <!-- HERO INLINE FORM -->
+      <div class="hero-form" id="heroForm">
+        <div class="hero-form-row">
+          <input
+            type="email"
+            id="heroEmail"
+            placeholder="Enter your work email"
+            class="hero-form-input"
+            autocomplete="email"
+          />
+          <button type="button" class="hero-form-btn" id="heroFormBtn">
+            Get Early Access
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="8" x2="13" y2="8"/><polyline points="9 4 13 8 9 12"/></svg>
+          </button>
+        </div>
+        <p class="hero-form-meta">
+          <span class="hero-form-pulse"></span>
+          No credit card &nbsp;·&nbsp; Free during beta &nbsp;·&nbsp; Data never used for training
+        </p>
+      </div>
+
+      <!-- PROOF CHIPS -->
+      <div class="hero-chips">
+        <span class="hero-chip">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          Privacy-first
+        </span>
+        <span class="hero-chip">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          Persistent context
+        </span>
+        <span class="hero-chip">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+          Multi-tool orchestration
+        </span>
+        <span class="hero-chip">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><polyline points="23 11 17 17 14 14"/></svg>
+          Human-in-the-loop
+        </span>
+      </div>
+
+      <!-- HERO SCREENSHOT -->
+      <div class="hero-screenshot">
+        <div class="screenshot-frame">
+          <img src="https://pandaos.ai/feature-hero.png" alt="PandaOS secure workspace — AI tools unified in one environment" class="screenshot-img" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       TRUST STRIP
+  ═══════════════════════════════════════════ -->
+  <section class="trust-strip reveal">
+    <div class="container">
+      <p class="trust-strip-heading">Built for teams that care about security and control</p>
+      <div class="trust-cards">
+
+        <div class="trust-card">
+          <div class="trust-card-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="3"/><path d="M9 9h6M9 12h6M9 15h4"/><rect x="5" y="5" width="2" height="2" rx=".5"/><rect x="5" y="9" width="2" height="2" rx=".5"/><rect x="5" y="13" width="2" height="2" rx=".5"/></svg>
+          </div>
+          <div>
+            <div class="trust-card-title">Isolated sandbox environment</div>
+            <div class="trust-card-desc">Every workflow runs inside a contained sandbox. AI actions are scoped and isolated — nothing touches systems outside the defined boundary.</div>
+          </div>
+        </div>
+
+        <div class="trust-card">
+          <div class="trust-card-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div>
+            <div class="trust-card-title">Your data is never used for training</div>
+            <div class="trust-card-desc">Your workflows, context, and business data are never shared with or used to improve AI models.</div>
+          </div>
+        </div>
+
+        <div class="trust-card">
+          <div class="trust-card-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><polyline points="23 11 17 17 14 14"/></svg>
+          </div>
+          <div>
+            <div class="trust-card-title">Human approval stays in the loop</div>
+            <div class="trust-card-desc">Your team reviews and approves before actions are taken. PandaOS coordinates — humans decide.</div>
+          </div>
+        </div>
+
+        <div class="trust-card">
+          <div class="trust-card-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2v-4M9 21H5a2 2 0 0 1-2-2v-4m0 0h18"/></svg>
+          </div>
+          <div>
+            <div class="trust-card-title">Permissioned integrations</div>
+            <div class="trust-card-desc">Connect only the tools you choose, with granular access controls. You set the boundaries.</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       PROBLEM — AI TOOL FRAGMENTATION
+  ═══════════════════════════════════════════ -->
+  <section class="problem-section reveal">
+    <div class="container">
+      <div class="section-eyebrow">The Problem</div>
+      <h2 class="section-title">AI is powerful.<br/>The workflow around it is broken.</h2>
+      <p class="section-sub">Teams are using too many disconnected AI tools. Work gets fragmented across tabs, chats, prompts, docs, browsers, and code editors. Context gets lost, work gets duplicated, and execution becomes messy.</p>
+
+      <div class="problem-grid">
+        <div class="problem-side problem-chaos">
+          <div class="problem-side-label problem-label-bad">Before PandaOS</div>
+          <ul class="problem-list">
+            <li class="problem-item">
+              <span class="prob-x">✕</span>
+              <div>
+                <strong>Too many AI tools</strong>
+                <p>ChatGPT, Copilot, Claude, Midjourney, Perplexity — each for a different task, none aware of the others.</p>
+              </div>
+            </li>
+            <li class="problem-item">
+              <span class="prob-x">✕</span>
+              <div>
+                <strong>Constant context switching</strong>
+                <p>Jumping between 12 tabs to coordinate a single workflow. Every switch costs focus and time.</p>
+              </div>
+            </li>
+            <li class="problem-item">
+              <span class="prob-x">✕</span>
+              <div>
+                <strong>Context lost between sessions</strong>
+                <p>Every new chat starts from zero. Your team rebuilds context daily instead of building on it.</p>
+              </div>
+            </li>
+            <li class="problem-item">
+              <span class="prob-x">✕</span>
+              <div>
+                <strong>Work gets repeated</strong>
+                <p>The same prompts, the same setups, the same briefings — over and over because nothing persists.</p>
+              </div>
+            </li>
+            <li class="problem-item">
+              <span class="prob-x">✕</span>
+              <div>
+                <strong>Fragmented execution</strong>
+                <p>AI advises. Humans still have to coordinate, copy, paste, and chase results across disconnected tools.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="problem-side problem-unified">
+          <div class="problem-side-label problem-label-good">With PandaOS</div>
+          <ul class="problem-list">
+            <li class="problem-item">
+              <span class="prob-check">✓</span>
+              <div>
+                <strong>One workspace for all your AI tools</strong>
+                <p>All your AI tools, connected and aware of each other, in a single secure environment.</p>
+              </div>
+            </li>
+            <li class="problem-item">
+              <span class="prob-check">✓</span>
+              <div>
+                <strong>Zero unnecessary context switching</strong>
+                <p>Coordinate AI work across tools without leaving your workspace. Everything stays connected.</p>
+              </div>
+            </li>
+            <li class="problem-item">
+              <span class="prob-check">✓</span>
+              <div>
+                <strong>Context that persists across sessions</strong>
+                <p>PandaOS keeps project context alive across sessions, tools, and team members. Continue, don't restart.</p>
+              </div>
+            </li>
+            <li class="problem-item">
+              <span class="prob-check">✓</span>
+              <div>
+                <strong>No repeated setup</strong>
+                <p>Your workflows, preferences, and context are preserved. Build on previous work instead of repeating it.</p>
+              </div>
+            </li>
+            <li class="problem-item">
+              <span class="prob-check">✓</span>
+              <div>
+                <strong>Coordinated, controlled execution</strong>
+                <p>PandaOS orchestrates actions across your AI stack — with human review at every key decision point.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       BLOCK A — AI CODING WORKSPACE
+  ═══════════════════════════════════════════ -->
+  <section class="coding-section reveal" id="coding">
+    <div class="container">
+      <div class="section-eyebrow">AI Coding Workspace</div>
+      <h2 class="section-title">The AI coding assistant<br/>that knows your whole stack.</h2>
+      <p class="section-sub">PandaOS does everything a dedicated AI code editor does — plus it keeps full context across sessions, connects your repo, deploys, and issue tracker, and keeps your team in the loop before anything ships.</p>
+
+      <!-- VS Bar -->
+      <div class="vs-bar">
+        <div class="vs-side vs-side-left">
+          <div class="vs-label">cursor / copilot</div>
+          <div class="vs-tags">
+            <span class="vs-tag vs-tag-gray">code completion</span>
+            <span class="vs-tag vs-tag-gray">single file context</span>
+            <span class="vs-tag vs-tag-gray">one session</span>
+            <span class="vs-tag vs-tag-gray">one developer</span>
+            <span class="vs-tag vs-tag-gray">no deploy context</span>
+          </div>
+        </div>
+        <div class="vs-divider">vs</div>
+        <div class="vs-side vs-side-right">
+          <div class="vs-label vs-label-green">pandaos</div>
+          <div class="vs-tags">
+            <span class="vs-tag vs-tag-green">code completion</span>
+            <span class="vs-tag vs-tag-green">full repo context</span>
+            <span class="vs-tag vs-tag-green">persistent sessions</span>
+            <span class="vs-tag vs-tag-green">team-wide context</span>
+            <span class="vs-tag vs-tag-green">GitHub + Vercel + Linear</span>
+            <span class="vs-tag vs-tag-green">human approval before deploy</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2-col split: editor + context panel -->
+      <div class="coding-split">
+        <!-- Left: Code editor mockup -->
+        <div class="code-editor">
+          <div class="editor-titlebar">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-green"></span>
+            <div class="editor-tabs">
+              <span class="editor-tab">checkout.ts</span>
+              <span class="editor-tab editor-tab-active">cart-reducer.ts</span>
+              <span class="editor-tab">auth.ts</span>
+            </div>
+          </div>
+          <div class="editor-body">
+            <div class="code-line"><span class="syn-cmt">// PandaOS — Acme Corp · Q2 API Refactor · session 4</span></div>
+            <div class="code-line"><span class="syn-cmt">// Context loaded: 3 open issues · last deploy: staging</span></div>
+            <div class="code-line code-blank">&nbsp;</div>
+            <div class="code-line"><span class="syn-kw">import</span> <span class="syn-fn">{ createSlice, PayloadAction }</span> <span class="syn-kw">from</span> <span class="syn-str">'@reduxjs/toolkit'</span></div>
+            <div class="code-line"><span class="syn-kw">import type</span> <span class="syn-fn">{ CartItem, CartState }</span> <span class="syn-kw">from</span> <span class="syn-str">'../types'</span></div>
+            <div class="code-line code-blank">&nbsp;</div>
+            <div class="code-line"><span class="syn-kw">const</span> <span class="syn-fn">initialState</span><span class="syn-op">:</span> <span class="syn-type">CartState</span> <span class="syn-op">=</span> <span class="syn-op">{</span></div>
+            <div class="code-line code-indent"><span class="syn-fn">items</span><span class="syn-op">:</span> <span class="syn-op">[]</span><span class="syn-op">,</span></div>
+            <div class="code-line code-indent"><span class="syn-fn">total</span><span class="syn-op">:</span> <span class="syn-num">0</span></div>
+            <div class="code-line"><span class="syn-op">}</span></div>
+            <div class="code-line code-blank">&nbsp;</div>
+            <div class="code-line ai-line"><span class="syn-cmt">// ✦ PandaOS — race condition fix · from Linear #DEV-042</span></div>
+            <div class="code-line ai-line"><span class="syn-kw">case</span> <span class="syn-str">'ADD_ITEM'</span><span class="syn-op">: {</span></div>
+            <div class="code-line ai-line code-indent"><span class="syn-kw">const</span> <span class="syn-fn">existing</span> <span class="syn-op">=</span> <span class="syn-fn">state</span><span class="syn-op">.</span><span class="syn-fn">items</span><span class="syn-op">.</span><span class="syn-fn">find</span><span class="syn-op">(</span></div>
+            <div class="code-line ai-line code-indent2"><span class="syn-op">(</span><span class="syn-fn">i</span><span class="syn-op">)</span> <span class="syn-op">=&gt;</span> <span class="syn-fn">i</span><span class="syn-op">.</span><span class="syn-fn">id</span> <span class="syn-op">===</span> <span class="syn-fn">action</span><span class="syn-op">.</span><span class="syn-fn">payload</span><span class="syn-op">.</span><span class="syn-fn">id</span></div>
+            <div class="code-line ai-line code-indent"><span class="syn-op">);</span></div>
+            <div class="code-line ai-line code-indent"><span class="syn-kw">if</span> <span class="syn-op">(</span><span class="syn-fn">existing</span><span class="syn-op">)</span> <span class="syn-kw">return</span> <span class="syn-op">{ ...</span><span class="syn-fn">state</span> <span class="syn-op">};</span> <span class="syn-cmt">// prevent duplicate</span></div>
+            <div class="code-line ai-line code-indent"><span class="syn-kw">return</span> <span class="syn-op">{ ...</span><span class="syn-fn">state</span><span class="syn-op">,</span> <span class="syn-fn">items</span><span class="syn-op">: [...</span><span class="syn-fn">state</span><span class="syn-op">.</span><span class="syn-fn">items</span><span class="syn-op">,</span> <span class="syn-fn">action</span><span class="syn-op">.</span><span class="syn-fn">payload</span><span class="syn-op">] };</span></div>
+            <div class="code-line ai-line"><span class="syn-op">}</span></div>
+            <div class="code-line code-blank">&nbsp;</div>
+            <div class="code-line"><span class="syn-cmt">// ✦ PandaOS: PR ready · tests passing · awaiting your approval</span></div>
+          </div>
+        </div>
+
+        <!-- Right: Context panel -->
+        <div class="ctx-panel-wrap">
+          <div class="ctx-panel-card">
+            <div class="ctx-panel-label">session context</div>
+            <div class="ctx-panel-title">Q2 API Refactor — Session 4</div>
+            <div class="ctx-panel-body">Continuing from last Tuesday. 3 open Linear issues in scope. Race condition in cart reducer identified in session 2 — fix drafted and ready for review.</div>
+            <div class="ctx-panel-badges"><span class="ctx-badge ctx-badge-green">● Context loaded</span></div>
+          </div>
+          <div class="ctx-panel-card">
+            <div class="ctx-panel-label">connected tools</div>
+            <div class="ctx-panel-title">GitHub · Linear · Vercel</div>
+            <div class="ctx-panel-body">PR #214 open on staging. Linear DEV-042 linked to this fix. Deploy target: production pending approval.</div>
+            <div class="ctx-panel-badges">
+              <span class="ctx-badge ctx-badge-blue">GitHub</span>
+              <span class="ctx-badge ctx-badge-blue">Linear</span>
+              <span class="ctx-badge ctx-badge-purple">Vercel</span>
+            </div>
+          </div>
+          <div class="ctx-panel-card">
+            <div class="ctx-panel-label">pending action</div>
+            <div class="ctx-panel-title">Awaiting your review before deploy</div>
+            <div class="ctx-panel-body">Tests passing on staging. PR description written. PandaOS will not deploy until you approve — human sign-off required.</div>
+            <div class="ctx-panel-badges"><span class="ctx-badge ctx-badge-green">Approve &amp; deploy</span></div>
+          </div>
+          <div class="ctx-panel-card">
+            <div class="ctx-panel-label">team handoff</div>
+            <div class="ctx-panel-title">New dev? Full context in seconds.</div>
+            <div class="ctx-panel-body">Anyone on the team opens this workspace and has the full session history, decisions, and pending items — no re-briefing sprint needed.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 feature cards -->
+      <div class="coding-cards">
+        <div class="coding-card">
+          <div class="coding-card-icon">🧠</div>
+          <h3 class="coding-card-title">Full repo + session context, not just the current file</h3>
+          <p class="coding-card-desc">PandaOS understands your codebase across sessions — previous decisions, open issues, deploy history, and team notes — so every suggestion is grounded in real project context, not just the file you have open.</p>
+        </div>
+        <div class="coding-card">
+          <div class="coding-card-icon">🔗</div>
+          <h3 class="coding-card-title">GitHub, Vercel, Linear — all connected in one workspace</h3>
+          <p class="coding-card-desc">Write code, review PRs, track issues, and coordinate deploys without leaving PandaOS. Your AI coding environment is aware of your entire engineering stack — not just the code.</p>
+        </div>
+        <div class="coding-card">
+          <div class="coding-card-icon">🛡️</div>
+          <h3 class="coding-card-title">Human approval before every merge and deploy</h3>
+          <p class="coding-card-desc">PandaOS never merges or deploys without your sign-off. Every PR, every push, every deploy surfaces for review first. Your codebase stays yours — AI assists, your team ships.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       SOLUTION — ONE WORKSPACE
+  ═══════════════════════════════════════════ -->
+  <section class="solution-section reveal">
+    <div class="container">
+      <div class="section-eyebrow">PandaOS</div>
+      <h2 class="section-title">One workspace for all<br/>your AI tools.</h2>
+      <p class="section-sub">PandaOS gives your team one secure place to work across AI tools, tasks, and workflows. Instead of jumping between disconnected apps, everything stays connected in a single workspace.</p>
+
+      <div class="solution-grid">
+        <div class="solution-card">
+          <div class="solution-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+          </div>
+          <h3 class="solution-card-title">Centralized workspace</h3>
+          <p class="solution-card-desc">One environment for all your AI tools, workflows, and team context. No more switching between apps to get things done.</p>
+        </div>
+        <div class="solution-card">
+          <div class="solution-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+          </div>
+          <h3 class="solution-card-title">Connected tools</h3>
+          <p class="solution-card-desc">Your AI tools, integrations, and workflows are aware of each other. Context flows automatically across the stack.</p>
+        </div>
+        <div class="solution-card">
+          <div class="solution-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <h3 class="solution-card-title">Less context switching</h3>
+          <p class="solution-card-desc">Coordinate AI work across your entire stack without leaving PandaOS. Focus on decisions, not navigation.</p>
+        </div>
+        <div class="solution-card">
+          <div class="solution-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <h3 class="solution-card-title">Unified execution</h3>
+          <p class="solution-card-desc">Work gets done in one place. AI coordinates across tools while your team stays in control of every outcome.</p>
+        </div>
+      </div>
+
+      <div class="hiw-screenshot reveal" style="margin-top:56px">
+        <div class="screenshot-frame screenshot-frame--inset">
+          <img
+            src="https://pandaos.ai/feature-workspace.png"
+            alt="PandaOS unified workspace — AI tools, workflows, and team context in one place"
+            class="screenshot-img"
+            width="1760"
+            height="1222"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       PERSISTENT CONTEXT
+  ═══════════════════════════════════════════ -->
+  <section class="context-section reveal">
+    <div class="container">
+      <div class="context-inner">
+        <div class="context-text">
+          <div class="section-eyebrow">Continuity</div>
+          <h2 class="section-title" style="font-size: clamp(28px,3.2vw,44px)">Context that persists.</h2>
+          <p class="section-sub" style="font-size:16px; margin-bottom:32px">PandaOS keeps track of your workflows, tools, and progress across sessions, so your team can continue work without rebuilding context every time. This is operational continuity — not just chat memory.</p>
+          <ul class="context-points">
+            <li>
+              <span class="ctx-check">✓</span>
+              <div>
+                <strong>Continue work across sessions</strong>
+                <p>Pick up exactly where you left off. Across tools, across days, across team members.</p>
+              </div>
+            </li>
+            <li>
+              <span class="ctx-check">✓</span>
+              <div>
+                <strong>Reduce repeated prompting</strong>
+                <p>No more re-briefing AI tools on your project every session. PandaOS maintains the context.</p>
+              </div>
+            </li>
+            <li>
+              <span class="ctx-check">✓</span>
+              <div>
+                <strong>Keep project context connected</strong>
+                <p>Decisions, outputs, and work history stay linked across your AI tools and workflows.</p>
+              </div>
+            </li>
+            <li>
+              <span class="ctx-check">✓</span>
+              <div>
+                <strong>Preserve continuity across teams</strong>
+                <p>When a team member picks up a task, they get full context — not a blank slate.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="context-visual">
+          <div class="ctx-card">
+            <div class="ctx-card-header">
+              <span class="ctx-card-title">Session: Product Launch Prep</span>
+              <span class="ctx-card-badge">● Context Active</span>
+            </div>
+            <div class="ctx-thread">
+              <div class="ctx-entry ctx-entry-done">
+                <div class="ctx-entry-icon">✓</div>
+                <div>
+                  <div class="ctx-entry-label">Session 1 · Mon</div>
+                  <div class="ctx-entry-text">Landing page copy drafted and approved</div>
+                </div>
+              </div>
+              <div class="ctx-entry ctx-entry-done">
+                <div class="ctx-entry-icon">✓</div>
+                <div>
+                  <div class="ctx-entry-label">Session 2 · Tue</div>
+                  <div class="ctx-entry-text">Email sequence written — 5 drafts pending review</div>
+                </div>
+              </div>
+              <div class="ctx-entry ctx-entry-done">
+                <div class="ctx-entry-icon">✓</div>
+                <div>
+                  <div class="ctx-entry-label">Session 3 · Wed</div>
+                  <div class="ctx-entry-text">Pricing page updated, A/B variants queued</div>
+                </div>
+              </div>
+              <div class="ctx-entry ctx-entry-active">
+                <div class="ctx-entry-icon ctx-entry-icon-active">→</div>
+                <div>
+                  <div class="ctx-entry-label">Now · Continuing</div>
+                  <div class="ctx-entry-text">Picking up social campaign — all prior context loaded</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       ORCHESTRATION, NOT REPLACEMENT
+  ═══════════════════════════════════════════ -->
+  <section class="orchestration-section reveal">
+    <div class="container">
+      <div class="section-eyebrow">Philosophy</div>
+      <h2 class="section-title">Orchestration,<br/>not replacement.</h2>
+      <p class="section-sub">PandaOS coordinates your AI tools and team workflows so work moves faster and more clearly. It does not replace human judgment. Humans stay in control while PandaOS helps structure, coordinate, and execute work across tools.</p>
+
+      <div class="orch-grid">
+        <div class="orch-card">
+          <div class="orch-card-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><polyline points="23 11 17 17 14 14"/></svg>
+          </div>
+          <h3 class="orch-card-title">Humans remain the decision-makers</h3>
+          <p class="orch-card-desc">Every key action in PandaOS is routed through human review before it executes. You set the thresholds. You approve the outcomes.</p>
+        </div>
+        <div class="orch-card">
+          <div class="orch-card-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+          </div>
+          <h3 class="orch-card-title">PandaOS coordinates tools and tasks</h3>
+          <p class="orch-card-desc">Instead of managing AI tools manually, PandaOS acts as the coordination layer — connecting, sequencing, and routing work across your stack.</p>
+        </div>
+        <div class="orch-card">
+          <div class="orch-card-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          </div>
+          <h3 class="orch-card-title">AI supports execution, not autonomy</h3>
+          <p class="orch-card-desc">AI works within clearly defined boundaries. PandaOS is not an autonomous agent that acts without oversight — it's a coordination system with controls built in.</p>
+        </div>
+        <div class="orch-card">
+          <div class="orch-card-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <h3 class="orch-card-title">Better human–AI collaboration</h3>
+          <p class="orch-card-desc">PandaOS makes collaboration between people and AI systems structured and clear — so your team can trust what's happening at every step.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       HOW IT WORKS
+  ═══════════════════════════════════════════ -->
+  <section class="how-it-works reveal" id="how-it-works">
+    <div class="container">
+      <div class="section-eyebrow">How it works</div>
+      <h2 class="section-title">From fragmented tools<br/>to coordinated workflows.</h2>
+      <p class="section-sub">Four steps to a more structured, secure, and continuous AI workflow.</p>
+
+      <div class="steps-grid steps-grid-4">
+        <div class="step-card">
+          <div class="step-number">01</div>
+          <div class="step-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+          </div>
+          <h3 class="step-title">Connect your tools</h3>
+          <p class="step-desc">Bring your AI apps, workflows, and team systems into PandaOS. Link your stack in one place with permissioned, secure integrations.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">02</div>
+          <div class="step-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <h3 class="step-title">Keep context alive</h3>
+          <p class="step-desc">PandaOS preserves context across sessions, tasks, and tools. Your team continues work without rebuilding from scratch every time.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">03</div>
+          <div class="step-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <h3 class="step-title">Coordinate work</h3>
+          <p class="step-desc">Use PandaOS to orchestrate actions across your AI stack and team workflows. Less switching. More coordinated execution.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">04</div>
+          <div class="step-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><polyline points="23 11 17 17 14 14"/></svg>
+          </div>
+          <h3 class="step-title">Review and approve</h3>
+          <p class="step-desc">Humans stay in control. Before key actions execute, your team reviews, approves, and decides. Oversight is built into every workflow.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       CAPABILITY CARDS
+  ═══════════════════════════════════════════ -->
+  <section class="features reveal">
+    <div class="container">
+      <div class="section-eyebrow">Capabilities</div>
+      <h2 class="section-title">Everything your team needs<br/>to work with AI — securely.</h2>
+      <p class="section-sub">Six core capabilities built around the pillars that matter: security, unified workflow, persistent context, and human oversight.</p>
+
+      <div class="screenshot-frame screenshot-frame--inset reveal" style="margin-bottom:56px">
+        <img
+          src="https://pandaos.ai/feature-agents.png"
+          alt="PandaOS workspace — capability overview"
+          class="screenshot-img"
+          width="1760"
+          height="1222"
+          loading="lazy"
+        />
+      </div>
+
+      <div class="tools-grid">
+        <div class="tool-card">
+          <div class="tool-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </div>
+          <div class="tool-name">Secure Workspace</div>
+          <div class="tool-desc">Sandboxed environment for all your AI work. Actions are isolated and scoped — never uncontrolled.</div>
+        </div>
+        <div class="tool-card">
+          <div class="tool-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+          </div>
+          <div class="tool-name">Tool Orchestration</div>
+          <div class="tool-desc">Coordinate work across your entire AI stack from one central workspace.</div>
+        </div>
+        <div class="tool-card">
+          <div class="tool-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div class="tool-name">Persistent Context</div>
+          <div class="tool-desc">Sessions, workflows, and project history preserved across your team and tools.</div>
+        </div>
+        <div class="tool-card">
+          <div class="tool-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><polyline points="23 11 17 17 14 14"/></svg>
+          </div>
+          <div class="tool-name">Human-in-the-loop</div>
+          <div class="tool-desc">Review and approval controls keep your team in command of every key decision.</div>
+        </div>
+        <div class="tool-card">
+          <div class="tool-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <div class="tool-name">Integrated Workflows</div>
+          <div class="tool-desc">Connect AI tasks, tool outputs, and team actions into structured, repeatable workflows.</div>
+        </div>
+        <div class="tool-card">
+          <div class="tool-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+          </div>
+          <div class="tool-name">Cross-team Collaboration</div>
+          <div class="tool-desc">Shared workspace context so every team member can contribute with full project continuity.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       INTEGRATIONS
+  ═══════════════════════════════════════════ -->
+  <section class="integrations reveal">
+    <div class="container">
+      <div class="section-eyebrow">Integrations</div>
+      <h2 class="section-title">Your tools, connected<br/>in one secure workspace.</h2>
+      <p class="section-sub">PandaOS works across the tools your team already uses. The goal is not to replace your stack — it's to unify it, reduce fragmentation, and coordinate work in one place.</p>
+      <div class="int-pills">
+        <div class="int-pill pill-active">
+          <svg width="15" height="15" viewBox="0 0 24 24"><path fill="#EA4335" d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.910 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg>
+          Gmail
+        </div>
+        <div class="int-pill pill-active">
+          <svg width="15" height="15" viewBox="0 0 24 24"><path fill="#0078d4" d="M21.64 5.91H2.36A2.36 2.36 0 0 0 0 8.27v7.46a2.36 2.36 0 0 0 2.36 2.36h19.28A2.36 2.36 0 0 0 24 15.73V8.27a2.36 2.36 0 0 0-2.36-2.36zm-9.64 7.8L2.82 7.36h18.36z"/></svg>
+          Outlook
+        </div>
+        <div class="int-pill pill-active">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M11.572 0c-.176 0-.31.001-.358.007a19.76 19.76 0 0 1-.364.033C6.073.43 2.18 3.332.11 7.695a11.86 11.86 0 0 0-.44 1.073C-.13 10.444-.048 12.3.51 14.03c.706 2.17 2.034 4.01 3.826 5.33 1.796 1.32 3.946 2.03 6.14 2.03 1.024 0 2.044-.143 3.022-.43 2.17-.66 4.04-1.99 5.39-3.81 1.35-1.82 2.07-4.01 2.07-6.26 0-.54-.04-1.08-.12-1.61a.346.346 0 0 0-.34-.29H12.01c-.18 0-.34.14-.35.32l-.15 2.44c-.01.18.13.34.31.35h1.88c-.41 1.45-1.33 2.7-2.6 3.52-1.25.8-2.74 1.12-4.21.91C5.79 16.6 4.42 15.81 3.41 14.65c-.79-.9-1.31-2.01-1.5-3.18-.19-1.18-.05-2.39.41-3.49.77-1.84 2.2-3.26 4.04-4 1.82-.74 3.82-.74 5.64 0l.36-.92A11.95 11.95 0 0 0 12 2.11c-.14 0-.28 0-.43.01V0h-.005z" fill="#000"/></svg>
+          Vercel
+        </div>
+        <div class="int-pill pill-active">
+          <svg width="15" height="15" viewBox="0 0 24 24"><path fill="#3ecf8e" d="M11.9 1.036c-.015-.986-1.26-1.41-1.874-.637L.764 12.05C.18 12.84.727 13.953 1.715 13.953H11.03l.174 9.012c.015.985 1.26 1.41 1.874.636l9.262-11.65c.584-.79.037-1.902-.95-1.902H12.076l-.175-9.013z"/></svg>
+          Supabase
+        </div>
+        <div class="int-pill pill-active">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z" fill="#1da1f2"/></svg>
+          Twitter/X
+        </div>
+        <div class="int-pill">Slack</div>
+        <div class="int-pill">GitHub</div>
+        <div class="int-pill">Linear</div>
+        <div class="int-pill">Notion</div>
+        <div class="int-pill">Jira</div>
+        <div class="int-pill">Figma</div>
+        <div class="int-pill">Stripe</div>
+        <div class="int-pill">HubSpot</div>
+        <div class="int-pill int-more">+20 more</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       BLOCK C — HOW PANDAOS COMPARES
+  ═══════════════════════════════════════════ -->
+  <section class="compare-section reveal" id="compare">
+    <div class="container">
+      <div class="compare-intro">
+        <div class="compare-intro-left">
+          <div class="section-eyebrow">How it stacks up</div>
+          <h2 class="section-title">Actively comparing<br/>your options? Good.</h2>
+        </div>
+        <div class="compare-intro-right">
+          <p class="compare-intro-text">PandaOS isn't a code autocomplete, a chatbot, or a no-code automation tool. It's the workspace layer that unifies them — with persistent context across sessions, sandboxed execution, and human approval built into every workflow from day one.</p>
+        </div>
+      </div>
+
+      <!-- Comparison table -->
+      <div class="compare-table-wrap">
+        <table class="compare-table" role="table" aria-label="PandaOS feature comparison">
+          <thead>
+            <tr>
+              <th class="ct-cap-col">Capability</th>
+              <th class="ct-panda-col">PandaOS</th>
+              <th>Cursor / Copilot</th>
+              <th>ChatGPT / Claude</th>
+              <th>n8n / Zapier</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Full-stack AI coding assistant</td>
+              <td class="ct-panda"><span class="ct-yes" aria-label="Yes">✓ Yes</span></td>
+              <td><span class="ct-yes" aria-label="Yes">✓ Yes</span></td>
+              <td><span class="ct-partial">Limited</span></td>
+              <td><span class="ct-no" aria-label="No">—</span></td>
+            </tr>
+            <tr>
+              <td>Persistent context across sessions</td>
+              <td class="ct-panda"><span class="ct-yes" aria-label="Yes">✓ Yes</span></td>
+              <td><span class="ct-partial">Per-file only</span></td>
+              <td><span class="ct-no" aria-label="No">No</span></td>
+              <td><span class="ct-no" aria-label="No">No</span></td>
+            </tr>
+            <tr>
+              <td>Bring your own API key (BYOK)</td>
+              <td class="ct-panda"><span class="ct-yes" aria-label="Yes">✓ Yes</span></td>
+              <td><span class="ct-partial">Partial</span></td>
+              <td><span class="ct-no" aria-label="No">No</span></td>
+              <td><span class="ct-no" aria-label="No">No</span></td>
+            </tr>
+            <tr>
+              <td>Sandboxed execution per workflow</td>
+              <td class="ct-panda"><span class="ct-yes" aria-label="Yes">✓ Yes</span></td>
+              <td><span class="ct-no" aria-label="No">No</span></td>
+              <td><span class="ct-no" aria-label="No">No</span></td>
+              <td><span class="ct-no" aria-label="No">No</span></td>
+            </tr>
+            <tr>
+              <td>Human approval before deploy / action</td>
+              <td class="ct-panda"><span class="ct-yes" aria-label="Yes">✓ Yes</span></td>
+              <td><span class="ct-no" aria-label="No">No</span></td>
+              <td><span class="ct-no" aria-label="No">No</span></td>
+              <td><span class="ct-partial">Optional</span></td>
+            </tr>
+            <tr>
+              <td>Multi-tool orchestration (code + email + ops)</td>
+              <td class="ct-panda"><span class="ct-yes" aria-label="Yes">✓ Yes</span></td>
+              <td><span class="ct-partial">Code only</span></td>
+              <td><span class="ct-no" aria-label="No">No</span></td>
+              <td><span class="ct-yes" aria-label="Yes">✓ Yes</span></td>
+            </tr>
+            <tr>
+              <td>Data never trains AI models</td>
+              <td class="ct-panda"><span class="ct-yes" aria-label="Yes">✓ Yes</span></td>
+              <td><span class="ct-partial">Opt-out</span></td>
+              <td><span class="ct-partial">Opt-out</span></td>
+              <td><span class="ct-partial">Depends</span></td>
+            </tr>
+            <tr>
+              <td>Cross-team context preservation</td>
+              <td class="ct-panda"><span class="ct-yes" aria-label="Yes">✓ Yes</span></td>
+              <td><span class="ct-no" aria-label="No">No</span></td>
+              <td><span class="ct-no" aria-label="No">No</span></td>
+              <td><span class="ct-no" aria-label="No">No</span></td>
+            </tr>
+            <tr>
+              <td>Works across eng + marketing + ops + finance</td>
+              <td class="ct-panda"><span class="ct-yes" aria-label="Yes">✓ Yes</span></td>
+              <td><span class="ct-no" aria-label="No">No</span></td>
+              <td><span class="ct-partial">Partial</span></td>
+              <td><span class="ct-partial">Partial</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- 3 alternative cards -->
+      <div class="alt-cards">
+        <div class="alt-card">
+          <div class="alt-keyword-tag">cursor alternative · ai code editor · ai coding assistant</div>
+          <h3 class="alt-card-title">Everything Cursor does. Plus the workspace layer on top.</h3>
+          <p class="alt-card-desc">Cursor is exceptional for individual devs in a single file. PandaOS gives your whole engineering team persistent session context, connected deploys, issue tracking, and human approval gates — not just in-file autocomplete.</p>
+          <a href="#waitlist" class="alt-card-cta">See how we compare to Cursor →</a>
+        </div>
+        <div class="alt-card">
+          <div class="alt-keyword-tag">claude alternative · chatgpt alternative · best ai for coding</div>
+          <h3 class="alt-card-title">Not a chat window. A persistent workspace for your whole team.</h3>
+          <p class="alt-card-desc">Claude and ChatGPT are powerful for individual tasks — but every session starts from zero. PandaOS keeps your project context alive across sessions and team members, coordinating work across your full AI stack.</p>
+          <a href="#waitlist" class="alt-card-cta">See how we compare to ChatGPT →</a>
+        </div>
+        <div class="alt-card">
+          <div class="alt-keyword-tag">n8n alternative · zapier alternative · ai automation</div>
+          <h3 class="alt-card-title">Coordination with context — not just trigger-action automation.</h3>
+          <p class="alt-card-desc">n8n and Zapier move data between apps. PandaOS understands your work — preserving context, drafting outputs, flagging decisions, and orchestrating across your AI stack without you building a workflow diagram.</p>
+          <a href="#waitlist" class="alt-card-cta">See how we compare to n8n →</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       USE CASES
+  ═══════════════════════════════════════════ -->
+  <section class="use-cases reveal" id="use-cases">
+    <div class="container">
+      <div class="section-eyebrow">Use cases</div>
+      <h2 class="section-title">One system for work<br/>across your team.</h2>
+      <p class="section-sub">PandaOS connects AI tools and team workflows across every function — with persistent context, coordinated execution, and human review at every step.</p>
+
+      <div class="uc-tabs">
+        <button class="uc-tab active" data-tab="dev">Engineering</button>
+        <button class="uc-tab" data-tab="marketing">Marketing</button>
+        <button class="uc-tab" data-tab="finance">Finance</button>
+        <button class="uc-tab" data-tab="ops">Operations</button>
+      </div>
+
+      <div class="uc-panels">
+
+        <!-- ENGINEERING -->
+        <div class="uc-panel active" data-panel="dev">
+          <div class="uc-panel-inner">
+            <div class="uc-text">
+              <div class="uc-dept-label">Engineering</div>
+              <h3 class="uc-title">Less tool switching.<br/>More coordinated shipping.</h3>
+              <ul class="uc-list">
+                <li><span class="uc-check">✓</span> Connect GitHub, Vercel, Linear, and your AI tools — all in one persistent workspace</li>
+                <li><span class="uc-check">✓</span> Coordinate build, test, and deploy workflows with context preserved across sessions</li>
+                <li><span class="uc-check">✓</span> Review and approve changes before execution — humans stay in control of deploys</li>
+                <li><span class="uc-check">✓</span> Project history and decisions persist across team members and sessions</li>
+              </ul>
+              <a href="#waitlist" class="btn btn-dark btn-md">Get access for engineering</a>
+            </div>
+            <div class="uc-visual">
+              <div class="uc-card">
+                <div class="uc-card-header">
+                  <span class="uc-card-title">Workspace: Q2 API Refactor</span>
+                  <span class="uc-card-status status-running">● Context Active</span>
+                </div>
+                <div class="uc-task-row done"><span>✓</span> Session context loaded from last Tuesday</div>
+                <div class="uc-task-row done"><span>✓</span> GitHub + Linear connected — 3 open issues in scope</div>
+                <div class="uc-task-row done"><span>✓</span> Draft fix prepared — awaiting your review</div>
+                <div class="uc-task-row pending"><span class="mini-spinner"></span> Pending approval before deploy</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- MARKETING -->
+        <div class="uc-panel" data-panel="marketing">
+          <div class="uc-panel-inner">
+            <div class="uc-text">
+              <div class="uc-dept-label">Marketing</div>
+              <h3 class="uc-title">Persistent campaign context.<br/>No more briefing from scratch.</h3>
+              <ul class="uc-list">
+                <li><span class="uc-check">✓</span> Campaign briefs, brand voice, and audience context preserved across sessions</li>
+                <li><span class="uc-check">✓</span> Coordinate content across AI tools without losing continuity between runs</li>
+                <li><span class="uc-check">✓</span> Review drafts and approve before publishing — human sign-off at every step</li>
+                <li><span class="uc-check">✓</span> Campaign history stays connected so your team builds on what worked</li>
+              </ul>
+              <a href="#waitlist" class="btn btn-dark btn-md">Get access for marketing</a>
+            </div>
+            <div class="uc-visual">
+              <div class="uc-card">
+                <div class="uc-card-header">
+                  <span class="uc-card-title">Workspace: Spring Launch</span>
+                  <span class="uc-card-status status-done">● Context Active</span>
+                </div>
+                <div class="uc-task-row done"><span>✓</span> Brand guidelines and campaign brief loaded</div>
+                <div class="uc-task-row done"><span>✓</span> Blog post drafted — continuing from last session</div>
+                <div class="uc-task-row done"><span>✓</span> Email sequence in progress — 3/5 approved</div>
+                <div class="uc-task-row pending"><span class="mini-spinner"></span> Awaiting review: social copy draft</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- FINANCE -->
+        <div class="uc-panel" data-panel="finance">
+          <div class="uc-panel-inner">
+            <div class="uc-text">
+              <div class="uc-dept-label">Finance</div>
+              <h3 class="uc-title">Coordinated reporting.<br/>Humans approve every output.</h3>
+              <ul class="uc-list">
+                <li><span class="uc-check">✓</span> Connect Stripe, bank data, and reporting tools — context persists across sessions</li>
+                <li><span class="uc-check">✓</span> Coordinate data pulls, summaries, and reports across your finance stack</li>
+                <li><span class="uc-check">✓</span> Every report flagged for human review before it's shared or acted upon</li>
+                <li><span class="uc-check">✓</span> Financial context — thresholds, decisions, history — preserved across the team</li>
+              </ul>
+              <a href="#waitlist" class="btn btn-dark btn-md">Get access for finance</a>
+            </div>
+            <div class="uc-visual">
+              <div class="uc-card">
+                <div class="uc-card-header">
+                  <span class="uc-card-title">Workspace: Monthly Close</span>
+                  <span class="uc-card-status status-done">● Context Active</span>
+                </div>
+                <div class="uc-task-row done"><span>✓</span> Stripe + bank data pulled — thresholds applied</div>
+                <div class="uc-task-row done"><span>✓</span> P&amp;L summary drafted — continuing from last month</div>
+                <div class="uc-task-row done"><span>✓</span> 2 anomalies flagged for your review</div>
+                <div class="uc-task-row pending"><span class="mini-spinner"></span> Awaiting approval before export</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- OPERATIONS -->
+        <div class="uc-panel" data-panel="ops">
+          <div class="uc-panel-inner">
+            <div class="uc-text">
+              <div class="uc-dept-label">Operations</div>
+              <h3 class="uc-title">Continuity across tasks.<br/>Less coordination overhead.</h3>
+              <ul class="uc-list">
+                <li><span class="uc-check">✓</span> Operational context — decisions, preferences, progress — persists across sessions</li>
+                <li><span class="uc-check">✓</span> Coordinate work across Slack, email, calendar, and project tools from one place</li>
+                <li><span class="uc-check">✓</span> Summaries and briefings prepared for human review — no unreviewed actions</li>
+                <li><span class="uc-check">✓</span> Team continuity: pick up any workflow with full context, no matter who started it</li>
+              </ul>
+              <a href="#waitlist" class="btn btn-dark btn-md">Get access for operations</a>
+            </div>
+            <div class="uc-visual">
+              <div class="uc-card">
+                <div class="uc-card-header">
+                  <span class="uc-card-title">Workspace: Weekly Ops</span>
+                  <span class="uc-card-status status-done">● Context Active — 7:02 AM</span>
+                </div>
+                <div class="uc-task-row done"><span>✓</span> Operational context loaded from prior session</div>
+                <div class="uc-task-row done"><span>✓</span> Inbox triage prepared — 5 priority items for review</div>
+                <div class="uc-task-row done"><span>✓</span> Slack summaries ready — awaiting your read</div>
+                <div class="uc-task-row done"><span>✓</span> Today's decisions briefed and prioritized</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       SECURITY DEEP-DIVE
+  ═══════════════════════════════════════════ -->
+  <section class="security-deep reveal" id="security">
+    <div class="container">
+      <div class="section-eyebrow">Security &amp; Privacy</div>
+      <h2 class="section-title">Privacy and security built<br/>into the foundation.</h2>
+      <p class="section-sub">Security is not a checkbox for PandaOS. It is a core product pillar. Every part of the system is designed around protecting your data, your workflows, and your team's trust.</p>
+
+      <div class="sec-cards">
+        <div class="sec-card">
+          <div class="sec-card-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </div>
+          <h3 class="sec-card-title">Sandboxed execution environment</h3>
+          <p class="sec-card-desc">Every AI workflow runs inside an isolated sandbox. Actions are scoped, contained, and cannot reach systems outside the defined boundary.</p>
+        </div>
+        <div class="sec-card">
+          <div class="sec-card-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3 class="sec-card-title">Your data never trains models</h3>
+          <p class="sec-card-desc">Customer data — your workflows, context, business information — is never shared with or used to train AI models. Full stop.</p>
+        </div>
+        <div class="sec-card">
+          <div class="sec-card-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2v-4M9 21H5a2 2 0 0 1-2-2v-4m0 0h18"/></svg>
+          </div>
+          <h3 class="sec-card-title">Permissioned integrations</h3>
+          <p class="sec-card-desc">You choose exactly which tools PandaOS can access and with what level of permission. No broad access by default.</p>
+        </div>
+        <div class="sec-card">
+          <div class="sec-card-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><polyline points="23 11 17 17 14 14"/></svg>
+          </div>
+          <h3 class="sec-card-title">Review and approval controls</h3>
+          <p class="sec-card-desc">Every significant action is routed through human review before it executes. Your team defines what requires approval.</p>
+        </div>
+        <div class="sec-card">
+          <div class="sec-card-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <h3 class="sec-card-title">Workspace-level oversight</h3>
+          <p class="sec-card-desc">Full visibility into what PandaOS has done, what it is doing, and what requires attention. Audit logs for every action.</p>
+        </div>
+        <div class="sec-card">
+          <div class="sec-card-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <h3 class="sec-card-title">Enterprise-ready trust model</h3>
+          <p class="sec-card-desc">Designed for teams that operate with real accountability. SOC 2 compliance in progress. Security documentation available on request.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       BLOCK B — BYOK
+  ═══════════════════════════════════════════ -->
+  <section class="byok-section reveal" id="byok">
+    <div class="container">
+      <div class="section-eyebrow">Security &amp; Credentials</div>
+      <h2 class="section-title">Your keys. Your models.<br/>Your control.</h2>
+      <p class="section-sub">Bring your own API key and PandaOS never proxies your data through its own infrastructure. Pair that with sandboxed execution and you get a combination no AI workspace competitor offers.</p>
+
+      <!-- Hero card 2-col -->
+      <div class="byok-hero">
+        <div class="byok-left">
+          <div class="byok-pill byok-pill-red">✕ How other AI tools work</div>
+          <h3 class="byok-card-headline">Your prompts and context pass through their servers.</h3>
+          <p class="byok-card-body">Cursor, Copilot, and most AI platforms proxy your requests — including your code, your business logic, your team's work — through their own infrastructure before reaching the model. You're often opted into training by default.</p>
+          <div class="byok-pill byok-pill-green">✓ How PandaOS works</div>
+          <p class="byok-card-body">With BYOK, your OpenAI, Anthropic, or Gemini key connects directly. Your data and prompts go straight to the model — not via PandaOS servers. And with per-workflow sandboxing, credentials are scoped and isolated at the execution layer.</p>
+        </div>
+        <div class="byok-right">
+          <div class="byok-flow-label">data flow · PandaOS with BYOK</div>
+          <div class="byok-flow">
+            <div class="byok-flow-row">
+              <div class="byok-flow-left">
+                <span class="byok-flow-icon">💻</span>
+                <div>
+                  <div class="byok-flow-name">Your code &amp; workflows</div>
+                  <div class="byok-flow-sub">stay in your sandboxed workspace</div>
+                </div>
+              </div>
+              <span class="byok-flow-badge byok-badge-green">[isolated]</span>
+            </div>
+            <div class="byok-flow-row">
+              <div class="byok-flow-left">
+                <span class="byok-flow-icon">🔑</span>
+                <div>
+                  <div class="byok-flow-name">Your API key</div>
+                  <div class="byok-flow-sub">encrypted, scoped per workspace</div>
+                </div>
+              </div>
+              <span class="byok-flow-badge byok-badge-green">[your key]</span>
+            </div>
+            <div class="byok-flow-row">
+              <div class="byok-flow-left">
+                <span class="byok-flow-icon">🤖</span>
+                <div>
+                  <div class="byok-flow-name">Your chosen model</div>
+                  <div class="byok-flow-sub">GPT-4o, Claude Opus, Gemini — you pick</div>
+                </div>
+              </div>
+              <span class="byok-flow-badge byok-badge-green">[your choice]</span>
+            </div>
+            <div class="byok-flow-row">
+              <div class="byok-flow-left">
+                <span class="byok-flow-icon">🚫</span>
+                <div>
+                  <div class="byok-flow-name">Model training on your data</div>
+                  <div class="byok-flow-sub">never happens — zero exceptions</div>
+                </div>
+              </div>
+              <span class="byok-flow-badge byok-badge-red">[never]</span>
+            </div>
+            <div class="byok-flow-row">
+              <div class="byok-flow-left">
+                <span class="byok-flow-icon">✅</span>
+                <div>
+                  <div class="byok-flow-name">Human approval</div>
+                  <div class="byok-flow-sub">required before every deploy &amp; action</div>
+                </div>
+              </div>
+              <span class="byok-flow-badge byok-badge-green">[always]</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 feature cards -->
+      <div class="byok-cards">
+        <div class="byok-card">
+          <div class="byok-card-icon">🔑</div>
+          <h3 class="byok-card-title">Bring your own API key</h3>
+          <p class="byok-card-desc">Connect your own OpenAI, Anthropic, or Gemini key. Your billing, your usage, your terms — PandaOS orchestrates but never holds your credentials.</p>
+        </div>
+        <div class="byok-card">
+          <div class="byok-card-icon">📦</div>
+          <h3 class="byok-card-title">BYOK + sandbox — unique in the market</h3>
+          <p class="byok-card-desc">No competitor combines bring-your-own-key with per-workflow sandboxed execution. Your key and your code context are scoped per workspace — architecturally isolated, not just by policy.</p>
+        </div>
+        <div class="byok-card">
+          <div class="byok-card-icon">🔒</div>
+          <h3 class="byok-card-title">Zero training on your codebase</h3>
+          <p class="byok-card-desc">Your code, your prompts, your architecture decisions — none of it is used to train AI models. What happens in your workspace stays in your workspace, period.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       FAQ
+  ═══════════════════════════════════════════ -->
+  <section class="faq reveal" id="faq">
+    <div class="container faq-inner">
+      <div class="section-eyebrow">Questions</div>
+      <h2 class="section-title">Everything you need to know.</h2>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            How is PandaOS different from AI chat tools like ChatGPT or Claude?
+            <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a">
+            <p>AI chat tools are single-session, single-purpose interfaces. PandaOS is a persistent workspace that connects your AI tools, preserves context across sessions, and coordinates work across your entire stack. You don't start from zero every time. Your context, decisions, and project history carry forward.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            How is PandaOS different from coding copilots like Cursor or GitHub Copilot?
+            <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a">
+            <p>Copilots work inside a single editor on a single task. PandaOS operates across your entire AI stack — engineering, marketing, ops, finance — in one unified workspace. It also preserves context across sessions and coordinates work across tools, something single-purpose copilots can't do.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            How does PandaOS handle privacy and security?
+            <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a">
+            <p>All AI workflows run inside an isolated sandbox — actions are scoped and cannot reach systems outside the defined boundary. Your data is never used to train AI models. Integrations are permissioned — you control exactly what PandaOS can access. Every significant action requires human review before it executes. SOC 2 compliance is in progress. Security documentation is available on request.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            Does PandaOS store context across sessions?
+            <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a">
+            <p>Yes. Persistent context is one of PandaOS's core capabilities. Your workflows, project history, decisions, and team context are preserved across sessions, tools, and team members. This is operational continuity — not just chat memory. You pick up where you left off, every time.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            Does PandaOS replace team members?
+            <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a">
+            <p>No. PandaOS is built around orchestration, not replacement. Humans remain the decision-makers. PandaOS coordinates your AI tools and workflows so your team can work more effectively — but every key action requires human review and approval. The goal is better collaboration between people and AI, not removing people from the loop.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            How does human review and approval work?
+            <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a">
+            <p>You define which actions require approval. PandaOS surfaces the output for your review before anything executes. You can approve, modify, or reject at any point. This applies to everything from drafts and reports to deployments and integrations. Oversight is built into the system — not bolted on.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            Which tools does PandaOS connect to?
+            <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a">
+            <p>Currently: Gmail, Outlook, GitHub, Vercel, Supabase, Notion, Linear, Jira, Slack, Stripe, Figma, HubSpot, Twitter/X, and 20 more. All integrations are permissioned — you connect only the tools you choose. We're adding integrations continuously based on what teams actually need. Tell us what you need when you apply.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       FINAL CTA / WAITLIST
+  ═══════════════════════════════════════════ -->
+  <section class="cta-section" id="waitlist">
+    <div class="cta-beam"></div>
+    <div class="container cta-inner">
+      <div class="cta-pill">Private beta · Free to join</div>
+      <h2 class="cta-h2">Bring your AI tools<br/>into one secure workspace.</h2>
+      <p class="cta-p">Work with persistent context, less fragmentation, and better coordination — while keeping your team in control.</p>
+
+      <div class="cta-trust-row">
+        <span class="ctr-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Privacy-first</span>
+        <span class="ctr-sep">·</span>
+        <span class="ctr-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Persistent context</span>
+        <span class="ctr-sep">·</span>
+        <span class="ctr-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Human-in-the-loop</span>
+        <span class="ctr-sep">·</span>
+        <span class="ctr-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Free during beta</span>
+      </div>
+
+      <form class="wl-form" id="waitlistForm" action="https://formspree.io/f/mjgabken" method="POST" novalidate>
+        <div class="wl-form-fields" id="wlFields">
+        <div class="wl-row wl-row-2">
+          <div class="wl-field">
+            <label class="wl-label" for="wlName">Your name</label>
+            <input class="wl-input" type="text" id="wlName" name="name" placeholder="Sarah Mitchell" required />
+          </div>
+          <div class="wl-field">
+            <label class="wl-label" for="wlEmail">Work email</label>
+            <input class="wl-input" type="email" id="wlEmail" name="email" placeholder="sarah@company.com" required />
+          </div>
+        </div>
+        <div class="wl-row wl-row-2">
+          <div class="wl-field">
+            <label class="wl-label" for="wlCompany">Company name</label>
+            <input class="wl-input" type="text" id="wlCompany" name="company" placeholder="Acme Inc." required />
+          </div>
+          <div class="wl-field">
+            <label class="wl-label" for="wlSize">Team size</label>
+            <div class="wl-select-wrap">
+              <select class="wl-input wl-select" id="wlSize" name="team_size" required>
+                <option value="" disabled selected>Select…</option>
+                <option value="1-5">1–5 people</option>
+                <option value="6-15">6–15 people</option>
+                <option value="16-50">16–50 people</option>
+                <option value="50+">50+ people</option>
+              </select>
+              <svg class="wl-select-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+            </div>
+          </div>
+        </div>
+        <div class="wl-field">
+          <label class="wl-label" for="wlChallenge">What does your current AI workflow look like? <span class="wl-opt">(optional)</span></label>
+          <textarea class="wl-input wl-textarea" id="wlChallenge" name="challenge" rows="3" placeholder="e.g. using multiple AI tools with no shared context, repeated setup every session..."></textarea>
+        </div>
+        <div class="wl-footer">
+          <p class="wl-note">We read every submission and respond personally. No auto-replies.</p>
+          <button type="submit" class="btn btn-primary btn-lg wl-submit" id="wlSubmit">
+            Apply for early access
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="8" x2="13" y2="8"/><polyline points="9 4 13 8 9 12"/></svg>
+          </button>
+        </div>
+        </div>
+        <div class="wl-success hidden" id="wlSuccess">
+          <div class="wls-icon">✓</div>
+          <h3>You're on the list.</h3>
+          <p>We'll reach out personally — usually within a day or two. Talk soon.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ── Sticky mobile CTA bar ─────────────────────────── -->
+  <div class="mobile-cta hidden" id="mobileCta" aria-hidden="true">
+    <a href="#waitlist" class="mobile-cta-btn">
+      Get Early Access — Free
+      <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="8" x2="13" y2="8"/><polyline points="9 4 13 8 9 12"/></svg>
+    </a>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="logo-icon">
+          <svg width="20" height="20" viewBox="0 0 28 28" fill="none">
+            <rect width="28" height="28" rx="8" fill="#0a0a0a"/>
+            <circle cx="14" cy="14" r="6" fill="white"/>
+            <circle cx="10" cy="10" r="2" fill="#0a0a0a"/>
+          </svg>
+        </div>
+        <span class="footer-brand-name">PandaOS by Pandata</span>
+      </div>
+      <a href="privacy.html" class="footer-link">Privacy Policy</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
